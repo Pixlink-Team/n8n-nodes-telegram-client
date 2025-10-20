@@ -43,6 +43,17 @@ These are the basic steps for working with the starter. For detailed guidance on
 
 Refer to our [documentation on creating nodes](https://docs.n8n.io/integrations/creating-nodes/) for detailed information on building your own nodes.
 
+## 🔧 Troubleshooting
+
+### TDLib Dynamic Loading Error
+
+If you're using the `@telepilotco/n8n-nodes-telepilot` community node and encounter a "Dynamic Loading Error" related to `libtdjson.dylib`, please refer to [FIX_TDLIB_ERROR.md](FIX_TDLIB_ERROR.md) for a complete solution.
+
+**Quick fix:**
+```bash
+./fix-tdlib.sh
+```
+
 ## License
 
 [MIT](https://github.com/n8n-io/n8n-nodes-starter/blob/master/LICENSE.md)
